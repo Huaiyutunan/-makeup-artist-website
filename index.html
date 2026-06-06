@@ -527,7 +527,8 @@ ul { list-style: none; }
 .gallery-item:nth-child(1) { grid-row: span 2; }
 .gallery-item:nth-child(3) { grid-row: span 2; }
 .gallery-item:nth-child(5) { grid-row: span 2; }
-.gallery-item:nth-child(6) { grid-column: span 2; }
+.gallery-item:nth-child(7) { grid-row: span 2; }
+.gallery-item:nth-child(8) { grid-column: span 2; }
 .gallery-placeholder {
   width: 100%; height: 100%;
   display: -webkit-box; display: -ms-flexbox; display: flex;
@@ -941,8 +942,9 @@ select.form-input::-ms-expand { display: none; }
   .portfolio-gallery > :nth-child(6) { -ms-grid-column: 1; -ms-grid-row: 6; }
   .gallery-item:nth-child(1),
   .gallery-item:nth-child(3),
-  .gallery-item:nth-child(5) { grid-row: auto; }
-  .gallery-item:nth-child(6) { grid-column: auto; }
+  .gallery-item:nth-child(5),
+  .gallery-item:nth-child(7) { grid-row: auto; }
+  .gallery-item:nth-child(8) { grid-column: auto; }
   .testimonials-grid {
     -ms-grid-columns: 1fr; grid-template-columns: 1fr;
   }
@@ -1165,8 +1167,10 @@ select.form-input::-ms-expand { display: none; }
       <h2 class="display-lg">每一笔都是用心之作</h2>
     </div>
     <div class="portfolio-gallery">
-      <div class="gallery-item animate"><div class="gallery-placeholder">新娘妆作品</div></div>
-      <div class="gallery-item animate animate-delay-1"><div class="gallery-placeholder">日常妆作品</div></div>
+      <div class="gallery-item animate"><img src="images/微信图片_20260606215938_204_152.jpg" alt="新娘妆作品" style="width: 100%; height: 100%; object-fit: cover;"></div>
+      <div class="gallery-item animate animate-delay-1"><img src="images/微信图片_20260606215939_205_152.jpg" alt="新娘妆作品" style="width: 100%; height: 100%; object-fit: cover;"></div>
+      <div class="gallery-item animate animate-delay-2"><img src="images/微信图片_20260606215940_206_152.jpg" alt="新娘妆作品" style="width: 100%; height: 100%; object-fit: cover;"></div>
+      <div class="gallery-item animate"><div class="gallery-placeholder">日常妆作品</div></div>
       <div class="gallery-item animate animate-delay-2"><div class="gallery-placeholder">晚宴妆作品</div></div>
       <div class="gallery-item animate"><div class="gallery-placeholder">订婚造型作品</div></div>
       <div class="gallery-item animate animate-delay-1"><div class="gallery-placeholder">特色妆作品</div></div>
