@@ -524,6 +524,7 @@ ul { list-style: none; }
   font-size: 13px;
 }
 .gallery-item:nth-child(1) { grid-row: span 2; }
+.gallery-item:nth-child(2) { grid-row: span 2; grid-column: span 2; }
 .gallery-item:nth-child(3) { grid-row: span 2; }
 .gallery-item:nth-child(4) { grid-row: span 2; }
 .gallery-item:nth-child(5) { grid-row: span 2; }
@@ -1052,9 +1053,10 @@ select.form-input::-ms-expand { display: none; }
   .portfolio-gallery > :nth-child(4) { -ms-grid-column: 1; -ms-grid-row: 4; }
   .portfolio-gallery > :nth-child(5) { -ms-grid-column: 1; -ms-grid-row: 5; }
   .gallery-item:nth-child(1),
+  .gallery-item:nth-child(2),
   .gallery-item:nth-child(3),
   .gallery-item:nth-child(4),
-  .gallery-item:nth-child(5) { grid-row: auto; }
+  .gallery-item:nth-child(5) { grid-row: auto; grid-column: auto; }
   .testimonials-grid {
     -ms-grid-columns: 1fr; grid-template-columns: 1fr;
   }
