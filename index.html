@@ -1297,7 +1297,15 @@ select.form-input::-ms-expand { display: none; }
         <div class="gallery-album-badge">19张</div>
         <span class="gallery-watermark">日常妆</span>
       </div>
-      <div class="gallery-item animate animate-delay-2"><div class="gallery-placeholder">晚宴妆作品</div><span class="gallery-watermark">晚宴妆</span></div>
+      <div class="gallery-item animate animate-delay-2 gallery-album-trigger" data-album="party">
+        <img src="images/微信图片_20260606215830_197_152.jpg" alt="晚宴妆作品" class="gallery-roll-img active" style="width: 100%; height: 100%; object-fit: cover;">
+        <img src="images/微信图片_20260606215831_198_152.jpg" alt="晚宴妆作品" class="gallery-roll-img" style="width: 100%; height: 100%; object-fit: cover;">
+        <img src="images/微信图片_20260606215832_199_152.jpg" alt="晚宴妆作品" class="gallery-roll-img" style="width: 100%; height: 100%; object-fit: cover;">
+        <img src="images/微信图片_20260606215833_200_152.jpg" alt="晚宴妆作品" class="gallery-roll-img" style="width: 100%; height: 100%; object-fit: cover;">
+        <img src="images/微信图片_20260606215834_201_152.jpg" alt="晚宴妆作品" class="gallery-roll-img" style="width: 100%; height: 100%; object-fit: cover;">
+        <div class="gallery-album-badge">5张</div>
+        <span class="gallery-watermark">晚宴妆</span>
+      </div>
       <div class="gallery-item animate gallery-album-trigger" data-album="engagement">
         <img src="images/微信图片_20260606214843_175_152.jpg" alt="订婚造型作品" class="gallery-roll-img active" style="width: 100%; height: 100%; object-fit: cover;">
         <img src="images/微信图片_20260606214844_176_152.jpg" alt="订婚造型作品" class="gallery-roll-img" style="width: 100%; height: 100%; object-fit: cover;">
@@ -1526,6 +1534,24 @@ select.form-input::-ms-expand { display: none; }
   <div class="lightbox-counter"><span class="slideCurrent">1</span> / <span class="slideTotal">3</span></div>
   <button class="lightbox-nav lightbox-prev" data-lightbox="bride">&lsaquo;</button>
   <button class="lightbox-nav lightbox-next" data-lightbox="bride">&rsaquo;</button>
+</div>
+
+<!-- ═══════════════════════════════════════════════════
+  LIGHTBOX — 晚宴妆作品集
+  ═══════════════════════════════════════════════════ -->
+<div class="lightbox-overlay" id="partyLightbox">
+  <button class="lightbox-close" data-lightbox="party">&times;</button>
+  <div class="lightbox-title">晚宴妆作品</div>
+  <div class="lightbox-slides">
+    <img src="images/微信图片_20260606215830_197_152.jpg" alt="晚宴妆" class="lightbox-slide active">
+    <img src="images/微信图片_20260606215831_198_152.jpg" alt="晚宴妆" class="lightbox-slide">
+    <img src="images/微信图片_20260606215832_199_152.jpg" alt="晚宴妆" class="lightbox-slide">
+    <img src="images/微信图片_20260606215833_200_152.jpg" alt="晚宴妆" class="lightbox-slide">
+    <img src="images/微信图片_20260606215834_201_152.jpg" alt="晚宴妆" class="lightbox-slide">
+  </div>
+  <div class="lightbox-counter"><span class="slideCurrent">1</span> / <span class="slideTotal">5</span></div>
+  <button class="lightbox-nav lightbox-prev" data-lightbox="party">&lsaquo;</button>
+  <button class="lightbox-nav lightbox-next" data-lightbox="party">&rsaquo;</button>
 </div>
 
 <!-- ═══════════════════════════════════════════════════
