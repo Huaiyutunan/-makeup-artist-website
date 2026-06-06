@@ -1530,6 +1530,7 @@ select.form-input::-ms-expand { display: none; }
         lightbox.classList.add('active');
         document.body.style.overflow = 'hidden';
         showSlide(albumId, 0);
+        startAutoPlay(albumId);
       }
     });
   }
@@ -1542,8 +1543,22 @@ select.form-input::-ms-expand { display: none; }
     slides[index].classList.add('active');
     document.getElementById('slideCurrent').textContent = index + 1;
     document.getElementById('slideTotal').textContent = slides.length;
-    // Store current index on lightbox
     document.getElementById(albumId + 'Lightbox').setAttribute('data-index', index);
+  }
+
+  var autoPlayTimer = null;
+  function startAutoPlay(albumId) {
+    stopAutoPlay();
+    autoPlayTimer = setInterval(function() {
+      navigateSlide(albumId, 1);
+    }, 3500);
+  }
+  function stopAutoPlay() {
+    if (autoPlayTimer) { clearInterval(autoPlayTimer); autoPlayTimer = null; }
+  }
+  function resetAutoPlay(albumId) {
+    stopAutoPlay();
+    startAutoPlay(albumId);
   }
 
   function navigateSlide(albumId, direction) {
@@ -1560,24 +1575,30 @@ select.form-input::-ms-expand { display: none; }
     document.getElementById('lightboxClose').addEventListener('click', function() {
       brideLightbox.classList.remove('active');
       document.body.style.overflow = '';
+      stopAutoPlay();
     });
     document.getElementById('lightboxPrev').addEventListener('click', function() {
       navigateSlide('bride', -1);
+      resetAutoPlay('bride');
     });
     document.getElementById('lightboxNext').addEventListener('click', function() {
       navigateSlide('bride', 1);
+      resetAutoPlay('bride');
     });
     // ESC key
     document.addEventListener('keydown', function(e) {
       if (e.keyCode === 27 && brideLightbox.classList.contains('active')) {
         brideLightbox.classList.remove('active');
         document.body.style.overflow = '';
+        stopAutoPlay();
       }
       if (e.keyCode === 37 && brideLightbox.classList.contains('active')) {
         navigateSlide('bride', -1);
+        resetAutoPlay('bride');
       }
       if (e.keyCode === 39 && brideLightbox.classList.contains('active')) {
         navigateSlide('bride', 1);
+        resetAutoPlay('bride');
       }
     });
     // Click backdrop
@@ -1585,6 +1606,7 @@ select.form-input::-ms-expand { display: none; }
       if (e.target === brideLightbox) {
         brideLightbox.classList.remove('active');
         document.body.style.overflow = '';
+        stopAutoPlay();
       }
     });
   }
