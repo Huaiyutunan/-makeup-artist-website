@@ -811,23 +811,45 @@ select.form-input::-ms-expand { display: none; }
   -webkit-transition: background 0.2s ease; transition: background 0.2s ease;
 }
 .lightbox-close:hover { background: rgba(255,255,255,0.2); }
-.lightbox-images {
-  display: -webkit-box; display: -ms-flexbox; display: flex;
-  -ms-flex-wrap: wrap; flex-wrap: wrap;
-  -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center;
-  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
-  gap: var(--spacing-lg); padding: var(--spacing-xl);
-  max-width: 1100px; width: 100%;
-}
-.lightbox-images img {
-  max-height: 75vh; max-width: 100%;
-  border-radius: var(--rounded-lg);
-  -o-object-fit: contain; object-fit: contain;
-}
 .lightbox-title {
   color: var(--color-on-dark);
   font-family: var(--font-display);
   font-size: 22px; margin-bottom: var(--spacing-lg);
+}
+.lightbox-slides {
+  position: relative; max-width: 900px; width: 100%;
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+  -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center;
+}
+.lightbox-slide {
+  display: none; max-height: 70vh; max-width: 100%;
+  border-radius: var(--rounded-lg);
+  -o-object-fit: contain; object-fit: contain;
+}
+.lightbox-slide.active { display: block; }
+.lightbox-counter {
+  color: var(--color-on-dark-soft);
+  font-size: 13px; margin-top: var(--spacing-md);
+}
+.lightbox-nav {
+  position: absolute; top: 50%; -webkit-transform: translateY(-50%); transform: translateY(-50%);
+  width: 44px; height: 44px; border-radius: 50%;
+  background: rgba(255,255,255,0.1); border: none; cursor: pointer;
+  color: var(--color-on-dark); font-size: 28px; line-height: 1;
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+  -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center;
+  -webkit-transition: background 0.2s ease; transition: background 0.2s ease;
+  z-index: 10;
+}
+.lightbox-nav:hover { background: rgba(255,255,255,0.25); }
+.lightbox-prev { left: 24px; }
+.lightbox-next { right: 24px; }
+@media (max-width: 767px) {
+  .lightbox-prev { left: 12px; }
+  .lightbox-next { right: 12px; }
+  .lightbox-nav { width: 36px; height: 36px; font-size: 22px; }
 }
 
 /* ═══════════════════════════════════════════════════
@@ -1434,11 +1456,14 @@ select.form-input::-ms-expand { display: none; }
 <div class="lightbox-overlay" id="brideLightbox">
   <button class="lightbox-close" id="lightboxClose">&times;</button>
   <div class="lightbox-title">新娘妆作品</div>
-  <div class="lightbox-images">
-    <img src="images/微信图片_20260606215938_204_152.jpg" alt="新娘妆">
-    <img src="images/微信图片_20260606215939_205_152.jpg" alt="新娘妆">
-    <img src="images/微信图片_20260606215940_206_152.jpg" alt="新娘妆">
+  <div class="lightbox-slides">
+    <img src="images/微信图片_20260606215938_204_152.jpg" alt="新娘妆" class="lightbox-slide active">
+    <img src="images/微信图片_20260606215939_205_152.jpg" alt="新娘妆" class="lightbox-slide">
+    <img src="images/微信图片_20260606215940_206_152.jpg" alt="新娘妆" class="lightbox-slide">
   </div>
+  <div class="lightbox-counter"><span id="slideCurrent">1</span> / <span id="slideTotal">3</span></div>
+  <button class="lightbox-nav lightbox-prev" id="lightboxPrev">&lsaquo;</button>
+  <button class="lightbox-nav lightbox-next" id="lightboxNext">&rsaquo;</button>
 </div>
 
 <!-- ═══════════════════════════════════════════════════
@@ -1495,7 +1520,7 @@ select.form-input::-ms-expand { display: none; }
     });
   }
 
-  // ── Lightbox / Album ──────────────────────────
+  // ── Lightbox / Album Slideshow ────────────────
   var albumTriggers = document.querySelectorAll('.gallery-album-trigger');
   for (var t = 0; t < albumTriggers.length; t++) {
     albumTriggers[t].addEventListener('click', function() {
@@ -1504,24 +1529,58 @@ select.form-input::-ms-expand { display: none; }
       if (lightbox) {
         lightbox.classList.add('active');
         document.body.style.overflow = 'hidden';
+        showSlide(albumId, 0);
       }
     });
   }
 
-  var lightboxClose = document.getElementById('lightboxClose');
+  function showSlide(albumId, index) {
+    var slides = document.querySelectorAll('#' + albumId + 'Lightbox .lightbox-slide');
+    for (var s = 0; s < slides.length; s++) {
+      slides[s].classList.remove('active');
+    }
+    slides[index].classList.add('active');
+    document.getElementById('slideCurrent').textContent = index + 1;
+    document.getElementById('slideTotal').textContent = slides.length;
+    // Store current index on lightbox
+    document.getElementById(albumId + 'Lightbox').setAttribute('data-index', index);
+  }
+
+  function navigateSlide(albumId, direction) {
+    var slides = document.querySelectorAll('#' + albumId + 'Lightbox .lightbox-slide');
+    var current = parseInt(document.getElementById(albumId + 'Lightbox').getAttribute('data-index'), 10) || 0;
+    var next = current + direction;
+    if (next < 0) next = slides.length - 1;
+    if (next >= slides.length) next = 0;
+    showSlide(albumId, next);
+  }
+
   var brideLightbox = document.getElementById('brideLightbox');
-  if (lightboxClose && brideLightbox) {
-    lightboxClose.addEventListener('click', function() {
+  if (brideLightbox) {
+    document.getElementById('lightboxClose').addEventListener('click', function() {
       brideLightbox.classList.remove('active');
       document.body.style.overflow = '';
     });
-    // ESC key to close
+    document.getElementById('lightboxPrev').addEventListener('click', function() {
+      navigateSlide('bride', -1);
+    });
+    document.getElementById('lightboxNext').addEventListener('click', function() {
+      navigateSlide('bride', 1);
+    });
+    // ESC key
     document.addEventListener('keydown', function(e) {
       if (e.keyCode === 27 && brideLightbox.classList.contains('active')) {
         brideLightbox.classList.remove('active');
         document.body.style.overflow = '';
       }
+      if (e.keyCode === 37 && brideLightbox.classList.contains('active')) {
+        navigateSlide('bride', -1);
+      }
+      if (e.keyCode === 39 && brideLightbox.classList.contains('active')) {
+        navigateSlide('bride', 1);
+      }
     });
+    // Click backdrop
     brideLightbox.addEventListener('click', function(e) {
       if (e.target === brideLightbox) {
         brideLightbox.classList.remove('active');
