@@ -818,16 +818,34 @@ select.form-input::-ms-expand { display: none; }
 }
 .lightbox-slides {
   position: relative; max-width: 900px; width: 100%;
+  height: 70vh;
   display: -webkit-box; display: -ms-flexbox; display: flex;
   -webkit-box-align: center; -ms-flex-align: center; align-items: center;
   -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center;
 }
 .lightbox-slide {
-  display: none; max-height: 70vh; max-width: 100%;
+  position: absolute; top: 0; left: 0;
+  max-height: 70vh; max-width: 100%;
   border-radius: var(--rounded-lg);
   -o-object-fit: contain; object-fit: contain;
+  opacity: 0;
+  -webkit-transform: scale(0.96) translateX(30px);
+  transform: scale(0.96) translateX(30px);
+  -webkit-transition: opacity 0.5s ease, -webkit-transform 0.5s ease;
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  pointer-events: none;
 }
-.lightbox-slide.active { display: block; }
+.lightbox-slide.active {
+  opacity: 1;
+  -webkit-transform: scale(1) translateX(0);
+  transform: scale(1) translateX(0);
+  pointer-events: auto;
+}
+.lightbox-slide.exit-left {
+  opacity: 0;
+  -webkit-transform: scale(0.96) translateX(-30px);
+  transform: scale(0.96) translateX(-30px);
+}
 .lightbox-counter {
   color: var(--color-on-dark-soft);
   font-size: 13px; margin-top: var(--spacing-md);
@@ -1535,12 +1553,25 @@ select.form-input::-ms-expand { display: none; }
     });
   }
 
-  function showSlide(albumId, index) {
+  function showSlide(albumId, index, direction) {
     var slides = document.querySelectorAll('#' + albumId + 'Lightbox .lightbox-slide');
-    for (var s = 0; s < slides.length; s++) {
-      slides[s].classList.remove('active');
+    var oldIndex = parseInt(document.getElementById(albumId + 'Lightbox').getAttribute('data-index'), 10) || 0;
+    // Exit animation on current slide
+    if (direction && slides[oldIndex]) {
+      slides[oldIndex].classList.add(direction > 0 ? 'exit-left' : '');
+      slides[oldIndex].classList.remove('active');
+    } else {
+      for (var s = 0; s < slides.length; s++) {
+        slides[s].classList.remove('active', 'exit-left');
+      }
     }
-    slides[index].classList.add('active');
+    // Clean up and activate new slide
+    setTimeout(function() {
+      for (var s = 0; s < slides.length; s++) {
+        slides[s].classList.remove('active', 'exit-left');
+      }
+      slides[index].classList.add('active');
+    }, direction ? 50 : 0);
     document.getElementById('slideCurrent').textContent = index + 1;
     document.getElementById('slideTotal').textContent = slides.length;
     document.getElementById(albumId + 'Lightbox').setAttribute('data-index', index);
@@ -1567,7 +1598,7 @@ select.form-input::-ms-expand { display: none; }
     var next = current + direction;
     if (next < 0) next = slides.length - 1;
     if (next >= slides.length) next = 0;
-    showSlide(albumId, next);
+    showSlide(albumId, next, direction);
   }
 
   var brideLightbox = document.getElementById('brideLightbox');
