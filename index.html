@@ -1279,7 +1279,19 @@ select.form-input::-ms-expand { display: none; }
       </div>
       <div class="gallery-item animate animate-delay-1"><div class="gallery-placeholder">日常妆作品</div></div>
       <div class="gallery-item animate animate-delay-2"><div class="gallery-placeholder">晚宴妆作品</div></div>
-      <div class="gallery-item animate"><div class="gallery-placeholder">订婚造型作品</div></div>
+      <div class="gallery-item animate gallery-album-trigger" data-album="engagement">
+        <img src="images/微信图片_20260606214843_175_152.jpg" alt="订婚造型作品" class="gallery-roll-img active" style="width: 100%; height: 100%; object-fit: cover;">
+        <img src="images/微信图片_20260606214844_176_152.jpg" alt="订婚造型作品" class="gallery-roll-img" style="width: 100%; height: 100%; object-fit: cover;">
+        <img src="images/微信图片_20260606214850_177_152.jpg" alt="订婚造型作品" class="gallery-roll-img" style="width: 100%; height: 100%; object-fit: cover;">
+        <img src="images/微信图片_20260606214858_178_152.jpg" alt="订婚造型作品" class="gallery-roll-img" style="width: 100%; height: 100%; object-fit: cover;">
+        <img src="images/微信图片_20260606214859_179_152.jpg" alt="订婚造型作品" class="gallery-roll-img" style="width: 100%; height: 100%; object-fit: cover;">
+        <img src="images/微信图片_20260606214900_180_152.jpg" alt="订婚造型作品" class="gallery-roll-img" style="width: 100%; height: 100%; object-fit: cover;">
+        <img src="images/微信图片_20260606214901_181_152.jpg" alt="订婚造型作品" class="gallery-roll-img" style="width: 100%; height: 100%; object-fit: cover;">
+        <img src="images/微信图片_20260606214902_182_152.jpg" alt="订婚造型作品" class="gallery-roll-img" style="width: 100%; height: 100%; object-fit: cover;">
+        <img src="images/微信图片_20260606214907_183_152.jpg" alt="订婚造型作品" class="gallery-roll-img" style="width: 100%; height: 100%; object-fit: cover;">
+        <img src="images/微信图片_20260606214910_184_152.jpg" alt="订婚造型作品" class="gallery-roll-img" style="width: 100%; height: 100%; object-fit: cover;">
+        <div class="gallery-album-badge">10张</div>
+      </div>
       <div class="gallery-item animate animate-delay-1"><div class="gallery-placeholder">特色妆作品</div></div>
       <div class="gallery-item animate animate-delay-2"><div class="gallery-placeholder">创意妆作品</div></div>
     </div>
@@ -1484,16 +1496,39 @@ select.form-input::-ms-expand { display: none; }
   LIGHTBOX — 新娘妆作品集
   ═══════════════════════════════════════════════════ -->
 <div class="lightbox-overlay" id="brideLightbox">
-  <button class="lightbox-close" id="lightboxClose">&times;</button>
+  <button class="lightbox-close" data-lightbox="bride">&times;</button>
   <div class="lightbox-title">新娘妆作品</div>
   <div class="lightbox-slides">
     <img src="images/微信图片_20260606215938_204_152.jpg" alt="新娘妆" class="lightbox-slide active">
     <img src="images/微信图片_20260606215939_205_152.jpg" alt="新娘妆" class="lightbox-slide">
     <img src="images/微信图片_20260606215940_206_152.jpg" alt="新娘妆" class="lightbox-slide">
   </div>
-  <div class="lightbox-counter"><span id="slideCurrent">1</span> / <span id="slideTotal">3</span></div>
-  <button class="lightbox-nav lightbox-prev" id="lightboxPrev">&lsaquo;</button>
-  <button class="lightbox-nav lightbox-next" id="lightboxNext">&rsaquo;</button>
+  <div class="lightbox-counter"><span class="slideCurrent">1</span> / <span class="slideTotal">3</span></div>
+  <button class="lightbox-nav lightbox-prev" data-lightbox="bride">&lsaquo;</button>
+  <button class="lightbox-nav lightbox-next" data-lightbox="bride">&rsaquo;</button>
+</div>
+
+<!-- ═══════════════════════════════════════════════════
+  LIGHTBOX — 订婚造型作品集
+  ═══════════════════════════════════════════════════ -->
+<div class="lightbox-overlay" id="engagementLightbox">
+  <button class="lightbox-close" data-lightbox="engagement">&times;</button>
+  <div class="lightbox-title">订婚造型作品</div>
+  <div class="lightbox-slides">
+    <img src="images/微信图片_20260606214843_175_152.jpg" alt="订婚造型" class="lightbox-slide active">
+    <img src="images/微信图片_20260606214844_176_152.jpg" alt="订婚造型" class="lightbox-slide">
+    <img src="images/微信图片_20260606214850_177_152.jpg" alt="订婚造型" class="lightbox-slide">
+    <img src="images/微信图片_20260606214858_178_152.jpg" alt="订婚造型" class="lightbox-slide">
+    <img src="images/微信图片_20260606214859_179_152.jpg" alt="订婚造型" class="lightbox-slide">
+    <img src="images/微信图片_20260606214900_180_152.jpg" alt="订婚造型" class="lightbox-slide">
+    <img src="images/微信图片_20260606214901_181_152.jpg" alt="订婚造型" class="lightbox-slide">
+    <img src="images/微信图片_20260606214902_182_152.jpg" alt="订婚造型" class="lightbox-slide">
+    <img src="images/微信图片_20260606214907_183_152.jpg" alt="订婚造型" class="lightbox-slide">
+    <img src="images/微信图片_20260606214910_184_152.jpg" alt="订婚造型" class="lightbox-slide">
+  </div>
+  <div class="lightbox-counter"><span class="slideCurrent">1</span> / <span class="slideTotal">10</span></div>
+  <button class="lightbox-nav lightbox-prev" data-lightbox="engagement">&lsaquo;</button>
+  <button class="lightbox-nav lightbox-next" data-lightbox="engagement">&rsaquo;</button>
 </div>
 
 <!-- ═══════════════════════════════════════════════════
@@ -1591,8 +1626,8 @@ select.form-input::-ms-expand { display: none; }
 
   function showSlide(albumId, index, direction) {
     var slides = document.querySelectorAll('#' + albumId + 'Lightbox .lightbox-slide');
-    var oldIndex = parseInt(document.getElementById(albumId + 'Lightbox').getAttribute('data-index'), 10) || 0;
-    // Exit animation on current slide
+    var lb = document.getElementById(albumId + 'Lightbox');
+    var oldIndex = parseInt(lb.getAttribute('data-index'), 10) || 0;
     if (direction && slides[oldIndex]) {
       slides[oldIndex].classList.add(direction > 0 ? 'exit-left' : '');
       slides[oldIndex].classList.remove('active');
@@ -1601,16 +1636,17 @@ select.form-input::-ms-expand { display: none; }
         slides[s].classList.remove('active', 'exit-left');
       }
     }
-    // Clean up and activate new slide
     setTimeout(function() {
-      for (var s = 0; s < slides.length; s++) {
-        slides[s].classList.remove('active', 'exit-left');
+      for (var s2 = 0; s2 < slides.length; s2++) {
+        slides[s2].classList.remove('active', 'exit-left');
       }
       slides[index].classList.add('active');
     }, direction ? 50 : 0);
-    document.getElementById('slideCurrent').textContent = index + 1;
-    document.getElementById('slideTotal').textContent = slides.length;
-    document.getElementById(albumId + 'Lightbox').setAttribute('data-index', index);
+    var counter = lb.querySelector('.slideCurrent');
+    var total = lb.querySelector('.slideTotal');
+    if (counter) counter.textContent = index + 1;
+    if (total) total.textContent = slides.length;
+    lb.setAttribute('data-index', index);
   }
 
   var autoPlayTimer = null;
@@ -1630,51 +1666,75 @@ select.form-input::-ms-expand { display: none; }
 
   function navigateSlide(albumId, direction) {
     var slides = document.querySelectorAll('#' + albumId + 'Lightbox .lightbox-slide');
-    var current = parseInt(document.getElementById(albumId + 'Lightbox').getAttribute('data-index'), 10) || 0;
+    var lb = document.getElementById(albumId + 'Lightbox');
+    var current = parseInt(lb.getAttribute('data-index'), 10) || 0;
     var next = current + direction;
     if (next < 0) next = slides.length - 1;
     if (next >= slides.length) next = 0;
     showSlide(albumId, next, direction);
   }
 
-  var brideLightbox = document.getElementById('brideLightbox');
-  if (brideLightbox) {
-    document.getElementById('lightboxClose').addEventListener('click', function() {
-      brideLightbox.classList.remove('active');
-      document.body.style.overflow = '';
-      stopAutoPlay();
+  function getActiveLightbox() {
+    var lbs = document.querySelectorAll('.lightbox-overlay');
+    for (var i = 0; i < lbs.length; i++) {
+      if (lbs[i].classList.contains('active')) return lbs[i];
+    }
+    return null;
+  }
+
+  function closeLightbox(lb) {
+    lb.classList.remove('active');
+    document.body.style.overflow = '';
+    stopAutoPlay();
+  }
+
+  // Wire up close buttons
+  var closeButtons = document.querySelectorAll('.lightbox-close');
+  for (var cb = 0; cb < closeButtons.length; cb++) {
+    closeButtons[cb].addEventListener('click', function() {
+      var lb = this.closest('.lightbox-overlay');
+      if (lb) closeLightbox(lb);
     });
-    document.getElementById('lightboxPrev').addEventListener('click', function() {
-      navigateSlide('bride', -1);
-      resetAutoPlay('bride');
+  }
+
+  // Wire up prev/next buttons
+  var prevButtons = document.querySelectorAll('.lightbox-prev');
+  for (var pb = 0; pb < prevButtons.length; pb++) {
+    prevButtons[pb].addEventListener('click', function() {
+      var albumId = this.getAttribute('data-lightbox');
+      navigateSlide(albumId, -1);
+      resetAutoPlay(albumId);
     });
-    document.getElementById('lightboxNext').addEventListener('click', function() {
-      navigateSlide('bride', 1);
-      resetAutoPlay('bride');
+  }
+  var nextButtons = document.querySelectorAll('.lightbox-next');
+  for (var nb = 0; nb < nextButtons.length; nb++) {
+    nextButtons[nb].addEventListener('click', function() {
+      var albumId = this.getAttribute('data-lightbox');
+      navigateSlide(albumId, 1);
+      resetAutoPlay(albumId);
     });
-    // ESC key
-    document.addEventListener('keydown', function(e) {
-      if (e.keyCode === 27 && brideLightbox.classList.contains('active')) {
-        brideLightbox.classList.remove('active');
-        document.body.style.overflow = '';
-        stopAutoPlay();
-      }
-      if (e.keyCode === 37 && brideLightbox.classList.contains('active')) {
-        navigateSlide('bride', -1);
-        resetAutoPlay('bride');
-      }
-      if (e.keyCode === 39 && brideLightbox.classList.contains('active')) {
-        navigateSlide('bride', 1);
-        resetAutoPlay('bride');
-      }
-    });
-    // Click backdrop
-    brideLightbox.addEventListener('click', function(e) {
-      if (e.target === brideLightbox) {
-        brideLightbox.classList.remove('active');
-        document.body.style.overflow = '';
-        stopAutoPlay();
-      }
+  }
+
+  // ESC + arrow key support
+  document.addEventListener('keydown', function(e) {
+    var active = getActiveLightbox();
+    if (!active) return;
+    if (e.keyCode === 27) { closeLightbox(active); }
+    if (e.keyCode === 37) {
+      var prevBtn = active.querySelector('.lightbox-prev');
+      if (prevBtn) { navigateSlide(prevBtn.getAttribute('data-lightbox'), -1); resetAutoPlay(prevBtn.getAttribute('data-lightbox')); }
+    }
+    if (e.keyCode === 39) {
+      var nextBtn = active.querySelector('.lightbox-next');
+      if (nextBtn) { navigateSlide(nextBtn.getAttribute('data-lightbox'), 1); resetAutoPlay(nextBtn.getAttribute('data-lightbox')); }
+    }
+  });
+
+  // Click backdrop to close
+  var allLightboxes = document.querySelectorAll('.lightbox-overlay');
+  for (var al = 0; al < allLightboxes.length; al++) {
+    allLightboxes[al].addEventListener('click', function(e) {
+      if (e.target === this) closeLightbox(this);
     });
   }
 
