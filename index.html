@@ -1,0 +1,1498 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>林若薇 | 化妆造型师</title>
+<meta name="description" content="林若薇 - 专业化妆造型师，新娘妆、日常妆、晚宴妆、护肤顾问">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* ═══════════════════════════════════════════════════
+   DESIGN TOKENS — DESIGN-claude.md
+   ═══════════════════════════════════════════════════ */
+:root {
+  --color-primary: #cc785c;
+  --color-primary-active: #a9583e;
+  --color-primary-disabled: #e6dfd8;
+  --color-ink: #141413;
+  --color-body: #3d3d3a;
+  --color-body-strong: #252523;
+  --color-muted: #6c6a64;
+  --color-muted-soft: #8e8b82;
+  --color-hairline: #e6dfd8;
+  --color-hairline-soft: #ebe6df;
+  --color-canvas: #faf9f5;
+  --color-surface-soft: #f5f0e8;
+  --color-surface-card: #efe9de;
+  --color-surface-cream-strong: #e8e0d2;
+  --color-surface-dark: #181715;
+  --color-surface-dark-elevated: #252320;
+  --color-surface-dark-soft: #1f1e1b;
+  --color-on-primary: #ffffff;
+  --color-on-dark: #faf9f5;
+  --color-on-dark-soft: #a09d96;
+  --font-display: "Cormorant Garamond", "EB Garamond", Garamond, "Times New Roman", serif;
+  --font-body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --spacing-xxl: 48px;
+  --spacing-section: 96px;
+  --rounded-md: 8px;
+  --rounded-lg: 12px;
+  --rounded-xl: 16px;
+  --rounded-pill: 9999px;
+}
+
+/* ═══════════════════════════════════════════════════
+   RESET & BASE
+   ═══════════════════════════════════════════════════ */
+*, *::before, *::after { -webkit-box-sizing: border-box; box-sizing: border-box; margin: 0; padding: 0; }
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  -ms-text-size-adjust: 100%;
+}
+body {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.55;
+  color: var(--color-body);
+  background-color: var(--color-canvas);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+img { max-width: 100%; display: block; }
+a { text-decoration: none; color: inherit; }
+ul { list-style: none; }
+
+.container {
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: var(--spacing-lg);
+  padding-right: var(--spacing-lg);
+}
+
+/* ═══════════════════════════════════════════════════
+   TYPOGRAPHY
+   ═══════════════════════════════════════════════════ */
+.display-xl {
+  font-family: var(--font-display);
+  font-size: 64px;
+  font-weight: 400;
+  line-height: 1.05;
+  letter-spacing: -1.5px;
+  color: var(--color-ink);
+}
+.display-lg {
+  font-family: var(--font-display);
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 1.1;
+  letter-spacing: -1px;
+  color: var(--color-ink);
+}
+.display-md {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 400;
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+  color: var(--color-ink);
+}
+.display-sm {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: -0.3px;
+  color: var(--color-ink);
+}
+.title-lg {
+  font-family: var(--font-body);
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.3;
+  color: var(--color-ink);
+}
+.title-md {
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--color-ink);
+}
+.title-sm {
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.4;
+  color: var(--color-ink);
+}
+.body-md { font-size: 16px; font-weight: 400; line-height: 1.55; }
+.body-sm { font-size: 14px; font-weight: 400; line-height: 1.55; }
+.caption {
+  font-size: 13px; font-weight: 500; line-height: 1.4;
+  color: var(--color-muted);
+}
+.caption-uppercase {
+  font-size: 12px; font-weight: 500; line-height: 1.4;
+  letter-spacing: 1.5px; text-transform: uppercase;
+}
+.text-muted { color: var(--color-muted); }
+.text-on-dark { color: var(--color-on-dark); }
+.text-on-dark-soft { color: var(--color-on-dark-soft); }
+
+/* ═══════════════════════════════════════════════════
+   BUTTONS
+   ═══════════════════════════════════════════════════ */
+.btn {
+  display: -webkit-inline-box; display: -ms-inline-flexbox; display: inline-flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+  -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center;
+  font-family: var(--font-body); font-size: 14px; font-weight: 500;
+  line-height: 1; border: none; cursor: pointer;
+  padding: 12px 20px; height: 40px; border-radius: var(--rounded-md);
+  -webkit-transition: background-color 0.2s ease;
+  transition: background-color 0.2s ease;
+  -webkit-user-select: none; -moz-user-select: none; -ms-user-select: none; user-select: none;
+}
+.btn-primary {
+  background-color: var(--color-primary);
+  color: var(--color-on-primary);
+}
+.btn-primary:hover { background-color: var(--color-primary-active); }
+.btn-secondary {
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  border: 1px solid var(--color-hairline);
+}
+.btn-secondary:hover { background-color: var(--color-surface-soft); }
+.btn-on-dark {
+  background-color: var(--color-surface-dark-elevated);
+  color: var(--color-on-dark);
+  border: 1px solid var(--color-surface-dark-elevated);
+}
+.btn-on-dark:hover { background-color: #302d2a; }
+.btn-coral-inverted {
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+}
+.btn-coral-inverted:hover { background-color: var(--color-surface-soft); }
+.btn-text {
+  background: transparent; color: var(--color-ink);
+  font-family: var(--font-body); font-size: 14px; font-weight: 500;
+  line-height: 1; border: none; cursor: pointer;
+  padding: 12px 20px; height: 40px;
+}
+
+/* ═══════════════════════════════════════════════════
+   SECTION BASE
+   ═══════════════════════════════════════════════════ */
+.section { padding-top: var(--spacing-section); padding-bottom: var(--spacing-section); }
+.section-label {
+  font-family: var(--font-body);
+  font-size: 12px; font-weight: 500; line-height: 1.4;
+  letter-spacing: 1.5px; text-transform: uppercase;
+  color: var(--color-primary);
+  margin-bottom: var(--spacing-sm);
+}
+.hero-band {
+  padding-top: var(--spacing-section);
+  padding-bottom: var(--spacing-section);
+  background-color: var(--color-canvas);
+}
+.surface-card { background-color: var(--color-surface-card); }
+.surface-dark { background-color: var(--color-surface-dark); }
+
+/* ═══════════════════════════════════════════════════
+   1. TOP NAV
+   ═══════════════════════════════════════════════════ */
+.top-nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  height: 64px;
+  /* solid fallback when backdrop-filter unsupported */
+  background-color: #faf9f5;
+  border-bottom: 1px solid var(--color-hairline);
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+}
+/* translucent + blur only for supporting browsers */
+@supports ((-webkit-backdrop-filter: blur(12px)) or (backdrop-filter: blur(12px))) {
+  .top-nav {
+    background-color: rgba(250,249,245,0.92);
+    -webkit-backdrop-filter: blur(12px);
+    backdrop-filter: blur(12px);
+  }
+}
+.top-nav .container {
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+  -webkit-box-pack: justify; -ms-flex-pack: justify; justify-content: space-between;
+  width: 100%;
+}
+.nav-brand {
+  font-family: var(--font-display);
+  font-size: 24px; font-weight: 400; letter-spacing: -0.5px;
+  color: var(--color-ink);
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+}
+.nav-brand > * + * { margin-left: 8px; }
+.nav-brand-mark {
+  width: 20px; height: 20px;
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+  -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center;
+}
+.nav-links {
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+}
+.nav-links > li + li { margin-left: var(--spacing-xl); }
+.nav-link {
+  font-family: var(--font-body);
+  font-size: 14px; font-weight: 500; line-height: 1.4;
+  color: var(--color-muted);
+  -webkit-transition: color 0.2s ease;
+  transition: color 0.2s ease;
+  white-space: nowrap;
+}
+.nav-link:hover { color: var(--color-ink); }
+.nav-cta {
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+}
+.nav-cta > * + * { margin-left: var(--spacing-md); }
+
+/* Hamburger — universally supported, no grid/flex dependency issues */
+.hamburger {
+  display: none;
+  -webkit-box-orient: vertical; -webkit-box-direction: normal;
+  -ms-flex-direction: column; flex-direction: column;
+  background: none; border: none; cursor: pointer; padding: 8px;
+}
+.hamburger > span + span { margin-top: 5px; }
+.hamburger span {
+  display: block; width: 20px; height: 1.5px;
+  background-color: var(--color-ink);
+  -webkit-transition: -webkit-transform 0.3s ease, opacity 0.3s ease;
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+.hamburger.active span:nth-child(1) {
+  -webkit-transform: translateY(6.5px) rotate(45deg);
+  transform: translateY(6.5px) rotate(45deg);
+}
+.hamburger.active span:nth-child(2) { opacity: 0; }
+.hamburger.active span:nth-child(3) {
+  -webkit-transform: translateY(-6.5px) rotate(-45deg);
+  transform: translateY(-6.5px) rotate(-45deg);
+}
+
+/* ═══════════════════════════════════════════════════
+   2. HERO
+   ═══════════════════════════════════════════════════ */
+.hero-inner {
+  display: -ms-grid; display: grid;
+  -ms-grid-columns: 1fr var(--spacing-xxl) 1fr;
+  grid-template-columns: 1fr 1fr;
+  grid-gap: var(--spacing-xxl);
+  gap: var(--spacing-xxl);
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+  min-height: calc(100vh - 64px);
+  padding-top: 64px;
+}
+/* IE11 grid positioning */
+.hero-inner > :nth-child(1) { -ms-grid-column: 1; }
+.hero-inner > :nth-child(2) { -ms-grid-column: 3; }
+.hero-content {
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-orient: vertical; -webkit-box-direction: normal;
+  -ms-flex-direction: column; flex-direction: column;
+}
+.hero-content > * + * { margin-top: var(--spacing-lg); }
+.hero-badge {
+  display: -webkit-inline-box; display: -ms-inline-flexbox; display: inline-flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+  -ms-flex-item-align: start; align-self: flex-start;
+  background-color: var(--color-surface-card);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  font-size: 13px; font-weight: 500;
+  padding: 4px 12px; border-radius: var(--rounded-pill);
+}
+.hero-badge > * + * { margin-left: 8px; }
+.hero-badge-dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background-color: var(--color-primary);
+  -ms-flex-negative: 0; flex-shrink: 0;
+}
+.hero-subtitle {
+  font-family: var(--font-body);
+  font-size: 18px; font-weight: 400; line-height: 1.55;
+  color: var(--color-muted);
+  max-width: 440px;
+}
+.hero-actions {
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -ms-flex-wrap: wrap; flex-wrap: wrap;
+  margin-top: var(--spacing-sm);
+}
+.hero-actions > * + * { margin-left: var(--spacing-sm); }
+.hero-visual {
+  background-color: var(--color-surface-card);
+  border-radius: var(--rounded-xl);
+  max-height: 560px;
+  width: 100%;
+  overflow: hidden;
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+  -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center;
+  position: relative;
+}
+.hero-visual {
+  aspect-ratio: 3 / 4;
+}
+/* aspect-ratio fallback for browsers that don't support it */
+@supports not (aspect-ratio: 1 / 1) {
+  .hero-visual { height: 0; padding-top: 133.33%; }
+  .hero-visual .hero-visual-placeholder {
+    position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+  }
+}
+.hero-visual-placeholder {
+  width: 100%; height: 100%;
+  background: linear-gradient(135deg,
+    var(--color-surface-card) 0%,
+    var(--color-surface-cream-strong) 50%,
+    var(--color-surface-card) 100%
+  );
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+  -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center;
+  color: var(--color-muted-soft);
+  font-size: 14px;
+}
+
+/* ═══════════════════════════════════════════════════
+   3. ABOUT
+   ═══════════════════════════════════════════════════ */
+.about-inner {
+  display: -ms-grid; display: grid;
+  -ms-grid-columns: 1fr var(--spacing-xxl) 1fr;
+  grid-template-columns: 1fr 1fr;
+  grid-gap: var(--spacing-xxl);
+  gap: var(--spacing-xxl);
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+}
+.about-inner > :nth-child(1) { -ms-grid-column: 1; }
+.about-inner > :nth-child(2) { -ms-grid-column: 3; }
+.about-image {
+  background-color: var(--color-surface-cream-strong);
+  border-radius: var(--rounded-lg);
+  overflow: hidden;
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+  -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center;
+  color: var(--color-muted-soft);
+}
+.about-image { aspect-ratio: 4 / 5; }
+@supports not (aspect-ratio: 1 / 1) {
+  .about-image { height: 0; padding-top: 125%; position: relative; }
+}
+.about-content {
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-orient: vertical; -webkit-box-direction: normal;
+  -ms-flex-direction: column; flex-direction: column;
+}
+.about-content > * + * { margin-top: var(--spacing-lg); }
+.about-text { color: var(--color-body); }
+.about-highlights {
+  display: -ms-grid; display: grid;
+  -ms-grid-columns: 1fr var(--spacing-md) 1fr;
+  grid-template-columns: 1fr 1fr;
+  grid-gap: var(--spacing-md);
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-sm);
+}
+.about-highlights > :nth-child(1) { -ms-grid-column: 1; }
+.about-highlights > :nth-child(2) { -ms-grid-column: 3; }
+.about-highlights > :nth-child(3) { -ms-grid-column: 1; -ms-grid-row: 2; }
+.about-highlights > :nth-child(4) { -ms-grid-column: 3; -ms-grid-row: 2; }
+.highlight-item {
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-orient: vertical; -webkit-box-direction: normal;
+  -ms-flex-direction: column; flex-direction: column;
+}
+.highlight-item > * + * { margin-top: 4px; }
+.highlight-number {
+  font-family: var(--font-display);
+  font-size: 36px; font-weight: 400; line-height: 1.15;
+  letter-spacing: -0.5px; color: var(--color-primary);
+}
+.highlight-label { color: var(--color-muted); }
+
+/* ═══════════════════════════════════════════════════
+   4. SERVICES
+   ═══════════════════════════════════════════════════ */
+.services-header { text-align: center; margin-bottom: var(--spacing-xxl); }
+.services-grid {
+  display: -ms-grid; display: grid;
+  -ms-grid-columns: 1fr var(--spacing-lg) 1fr var(--spacing-lg) 1fr;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: var(--spacing-lg);
+  gap: var(--spacing-lg);
+}
+.services-grid > :nth-child(1) { -ms-grid-column: 1; }
+.services-grid > :nth-child(2) { -ms-grid-column: 3; }
+.services-grid > :nth-child(3) { -ms-grid-column: 5; }
+.services-grid > :nth-child(4) { -ms-grid-column: 1; -ms-grid-row: 2; }
+.services-grid > :nth-child(5) { -ms-grid-column: 3; -ms-grid-row: 2; }
+.services-grid > :nth-child(6) { -ms-grid-column: 5; -ms-grid-row: 2; }
+.service-card {
+  background-color: var(--color-surface-card);
+  border-radius: var(--rounded-lg);
+  padding: var(--spacing-xl);
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-orient: vertical; -webkit-box-direction: normal;
+  -ms-flex-direction: column; flex-direction: column;
+  -webkit-transition: -webkit-transform 0.3s ease;
+  transition: transform 0.3s ease;
+}
+.service-card > * + * { margin-top: var(--spacing-md); }
+.service-card:hover {
+  -webkit-transform: translateY(-4px);
+  transform: translateY(-4px);
+}
+.service-icon {
+  width: 48px; height: 48px;
+  border-radius: var(--rounded-md);
+  background-color: var(--color-canvas);
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+  -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center;
+  font-size: 22px;
+  -ms-flex-negative: 0; flex-shrink: 0;
+}
+.service-card p { color: var(--color-muted); }
+.service-footer {
+  margin-top: auto; padding-top: var(--spacing-md);
+  border-top: 1px solid var(--color-hairline);
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+  -webkit-box-pack: justify; -ms-flex-pack: justify; justify-content: space-between;
+}
+.service-price {
+  font-family: var(--font-display);
+  font-size: 20px; font-weight: 400; color: var(--color-ink);
+}
+
+/* ═══════════════════════════════════════════════════
+   5. PORTFOLIO — dark surface
+   ═══════════════════════════════════════════════════ */
+.portfolio-header { margin-bottom: var(--spacing-xxl); }
+.portfolio-header .section-label { color: var(--color-primary); }
+.portfolio-header .display-lg { color: var(--color-on-dark); }
+.portfolio-gallery {
+  display: -ms-grid; display: grid;
+  -ms-grid-columns: 1fr var(--spacing-md) 1fr var(--spacing-md) 1fr;
+  grid-template-columns: repeat(3, 1fr);
+  grid-auto-rows: 240px;
+  grid-gap: var(--spacing-md);
+  gap: var(--spacing-md);
+}
+.portfolio-gallery > :nth-child(1) { -ms-grid-column: 1; }
+.portfolio-gallery > :nth-child(2) { -ms-grid-column: 3; }
+.portfolio-gallery > :nth-child(3) { -ms-grid-column: 5; }
+.portfolio-gallery > :nth-child(4) { -ms-grid-column: 1; -ms-grid-row: 2; }
+.portfolio-gallery > :nth-child(5) { -ms-grid-column: 3; -ms-grid-row: 2; }
+.portfolio-gallery > :nth-child(6) { -ms-grid-column: 5; -ms-grid-row: 2; }
+.gallery-item {
+  border-radius: var(--rounded-lg);
+  overflow: hidden;
+  background-color: var(--color-surface-dark-elevated);
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+  -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center;
+  color: var(--color-on-dark-soft);
+  font-size: 13px;
+}
+.gallery-item:nth-child(1) { grid-row: span 2; }
+.gallery-item:nth-child(3) { grid-row: span 2; }
+.gallery-item:nth-child(5) { grid-row: span 2; }
+.gallery-item:nth-child(6) { grid-column: span 2; }
+.gallery-placeholder {
+  width: 100%; height: 100%;
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+  -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center;
+  background: linear-gradient(135deg,
+    var(--color-surface-dark-elevated),
+    var(--color-surface-dark-soft)
+  );
+}
+
+/* ═══════════════════════════════════════════════════
+   6. TESTIMONIALS
+   ═══════════════════════════════════════════════════ */
+.testimonials-header { text-align: center; margin-bottom: var(--spacing-xxl); }
+.testimonials-grid {
+  display: -ms-grid; display: grid;
+  -ms-grid-columns: 1fr var(--spacing-lg) 1fr var(--spacing-lg) 1fr;
+  grid-template-columns: repeat(3, 1fr);
+  grid-gap: var(--spacing-lg);
+  gap: var(--spacing-lg);
+}
+.testimonials-grid > :nth-child(1) { -ms-grid-column: 1; }
+.testimonials-grid > :nth-child(2) { -ms-grid-column: 3; }
+.testimonials-grid > :nth-child(3) { -ms-grid-column: 5; }
+.testimonial-card {
+  background-color: var(--color-canvas);
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--rounded-lg);
+  padding: var(--spacing-xl);
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-orient: vertical; -webkit-box-direction: normal;
+  -ms-flex-direction: column; flex-direction: column;
+}
+.testimonial-card > * + * { margin-top: var(--spacing-lg); }
+.testimonial-stars {
+  color: var(--color-primary);
+  font-size: 16px; letter-spacing: 2px;
+}
+.testimonial-text {
+  color: var(--color-body);
+  font-style: italic;
+  -webkit-box-flex: 1; -ms-flex-positive: 1; flex-grow: 1;
+}
+.testimonial-author {
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+  padding-top: var(--spacing-md);
+  border-top: 1px solid var(--color-hairline-soft);
+}
+.testimonial-author > * + * { margin-left: var(--spacing-sm); }
+.author-avatar {
+  width: 40px; height: 40px; border-radius: 50%;
+  background-color: var(--color-surface-card);
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+  -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center;
+  font-size: 14px; color: var(--color-muted-soft);
+  -ms-flex-negative: 0; flex-shrink: 0;
+}
+.author-info {
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-orient: vertical; -webkit-box-direction: normal;
+  -ms-flex-direction: column; flex-direction: column;
+}
+.author-name { font-size: 14px; font-weight: 500; color: var(--color-ink); }
+.author-role { font-size: 13px; color: var(--color-muted); }
+
+/* ═══════════════════════════════════════════════════
+   7. CTA BAND
+   ═══════════════════════════════════════════════════ */
+.cta-band {
+  padding: 64px 0;
+  background-color: var(--color-primary);
+  border-radius: var(--rounded-lg);
+  text-align: center;
+}
+.cta-band .display-sm { color: var(--color-on-primary); margin-bottom: var(--spacing-md); }
+.cta-band p {
+  color: rgba(255,255,255,0.85);
+  max-width: 480px;
+  margin-left: auto; margin-right: auto;
+  margin-bottom: var(--spacing-xl);
+}
+
+/* ═══════════════════════════════════════════════════
+   8. FOOTER
+   ═══════════════════════════════════════════════════ */
+.footer {
+  background-color: var(--color-surface-dark);
+  padding-top: 64px;
+  padding-bottom: var(--spacing-xl);
+}
+.footer-top {
+  display: -ms-grid; display: grid;
+  -ms-grid-columns: 2fr var(--spacing-xxl) 1fr var(--spacing-xxl) 1fr var(--spacing-xxl) 1fr;
+  grid-template-columns: 2fr 1fr 1fr 1fr;
+  grid-gap: var(--spacing-xxl);
+  gap: var(--spacing-xxl);
+  margin-bottom: var(--spacing-xxl);
+}
+.footer-top > :nth-child(1) { -ms-grid-column: 1; }
+.footer-top > :nth-child(2) { -ms-grid-column: 3; }
+.footer-top > :nth-child(3) { -ms-grid-column: 5; }
+.footer-top > :nth-child(4) { -ms-grid-column: 7; }
+.footer-brand {
+  font-family: var(--font-display);
+  font-size: 24px; font-weight: 400;
+  color: var(--color-on-dark);
+  margin-bottom: var(--spacing-md);
+}
+.footer-desc {
+  color: var(--color-on-dark-soft);
+  max-width: 280px;
+}
+.footer-col-title {
+  font-size: 14px; font-weight: 500;
+  color: var(--color-on-dark);
+  margin-bottom: var(--spacing-md);
+}
+.footer-links {
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-orient: vertical; -webkit-box-direction: normal;
+  -ms-flex-direction: column; flex-direction: column;
+}
+.footer-links > * + * { margin-top: var(--spacing-xs); }
+.footer-link {
+  color: var(--color-on-dark-soft);
+  -webkit-transition: color 0.2s ease;
+  transition: color 0.2s ease;
+}
+.footer-link:hover { color: var(--color-on-dark); }
+.footer-bottom {
+  border-top: 1px solid var(--color-surface-dark-elevated);
+  padding-top: var(--spacing-lg);
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-pack: justify; -ms-flex-pack: justify; justify-content: space-between;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+}
+.footer-copyright { color: var(--color-on-dark-soft); }
+.footer-social {
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+}
+.footer-social > * + * { margin-left: var(--spacing-md); }
+.social-link {
+  width: 36px; height: 36px; border-radius: var(--rounded-pill);
+  background-color: var(--color-surface-dark-elevated);
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+  -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center;
+  color: var(--color-on-dark-soft);
+  -webkit-transition: background-color 0.2s ease, color 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+.social-link:hover { background-color: var(--color-primary); color: var(--color-on-primary); }
+
+/* ═══════════════════════════════════════════════════
+   9. CONTACT FORM
+   ═══════════════════════════════════════════════════ */
+.contact-inner {
+  display: -ms-grid; display: grid;
+  -ms-grid-columns: 1fr var(--spacing-xxl) 1fr;
+  grid-template-columns: 1fr 1fr;
+  grid-gap: var(--spacing-xxl);
+  gap: var(--spacing-xxl);
+  -webkit-box-align: start; -ms-flex-align: start; align-items: start;
+}
+.contact-inner > :nth-child(1) { -ms-grid-column: 1; }
+.contact-inner > :nth-child(2) { -ms-grid-column: 3; }
+.contact-info {
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-orient: vertical; -webkit-box-direction: normal;
+  -ms-flex-direction: column; flex-direction: column;
+}
+.contact-info > * + * { margin-top: var(--spacing-lg); }
+.contact-item {
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: start; -ms-flex-align: start; align-items: flex-start;
+}
+.contact-item > * + * { margin-left: var(--spacing-md); }
+.contact-item-icon {
+  width: 36px; height: 36px; border-radius: var(--rounded-pill);
+  background-color: var(--color-canvas);
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+  -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center;
+  -ms-flex-negative: 0; flex-shrink: 0;
+  font-size: 16px;
+}
+.form-group { margin-bottom: var(--spacing-md); }
+.form-label {
+  display: block; font-size: 14px; font-weight: 500;
+  color: var(--color-ink); margin-bottom: 6px;
+}
+.form-input, .form-textarea {
+  display: block;
+  width: 100%;
+  background-color: var(--color-canvas);
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--rounded-md);
+  padding: 10px 14px;
+  font-family: var(--font-body);
+  font-size: 16px; font-weight: 400; line-height: 1.55;
+  color: var(--color-ink);
+  -webkit-transition: border-color 0.2s ease, -webkit-box-shadow 0.2s ease;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  outline: none;
+  /* reset vendor-prefixed appearance for consistent rendering */
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+}
+.form-input { height: 40px; }
+.form-textarea { min-height: 120px; resize: vertical; }
+.form-input:focus, .form-textarea:focus {
+  border-color: var(--color-primary);
+  -webkit-box-shadow: 0 0 0 3px rgba(204,120,92,0.15);
+  box-shadow: 0 0 0 3px rgba(204,120,92,0.15);
+}
+/* Restore native select arrow via background-image */
+select.form-input {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236c6a64' stroke-width='1.5' fill='none'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 36px;
+}
+/* IE10+ select arrow fix */
+select.form-input::-ms-expand { display: none; }
+.form-submit-row { margin-top: var(--spacing-lg); }
+.form-success {
+  display: none; padding: var(--spacing-md);
+  background-color: var(--color-canvas);
+  border-radius: var(--rounded-md);
+  color: var(--color-ink);
+  text-align: center; margin-top: var(--spacing-md);
+}
+.form-success.visible { display: block; }
+.form-error {
+  color: #c64545; font-size: 13px; margin-top: 4px;
+  display: none;
+}
+.form-error.visible { display: block; }
+
+/* ═══════════════════════════════════════════════════
+   ANIMATIONS — IntersectionObserver (JS polyfill)
+   ═══════════════════════════════════════════════════ */
+.animate {
+  opacity: 0;
+  -webkit-transform: translateY(24px);
+  transform: translateY(24px);
+  -webkit-transition: opacity 0.7s ease, -webkit-transform 0.7s ease;
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+.animate.visible {
+  opacity: 1;
+  -webkit-transform: translateY(0);
+  transform: translateY(0);
+}
+.animate-delay-1 {
+  -webkit-transition-delay: 0.1s;
+  transition-delay: 0.1s;
+}
+.animate-delay-2 {
+  -webkit-transition-delay: 0.2s;
+  transition-delay: 0.2s;
+}
+.animate-delay-3 {
+  -webkit-transition-delay: 0.3s;
+  transition-delay: 0.3s;
+}
+
+/* ═══════════════════════════════════════════════════
+   MOBILE MENU
+   ═══════════════════════════════════════════════════ */
+.mobile-menu {
+  display: none;
+  position: fixed; top: 64px; left: 0; right: 0; bottom: 0;
+  background-color: var(--color-canvas); z-index: 99;
+  -webkit-box-orient: vertical; -webkit-box-direction: normal;
+  -ms-flex-direction: column; flex-direction: column;
+  -webkit-box-align: center; -ms-flex-align: center; align-items: center;
+  -webkit-box-pack: center; -ms-flex-pack: center; justify-content: center;
+  opacity: 0; pointer-events: none;
+  -webkit-transition: opacity 0.3s ease;
+  transition: opacity 0.3s ease;
+}
+.mobile-menu > * + * { margin-top: var(--spacing-xl); }
+.mobile-menu.active {
+  display: -webkit-box; display: -ms-flexbox; display: flex;
+  opacity: 1; pointer-events: auto;
+}
+.mobile-menu .nav-link { font-size: 20px; }
+
+/* ═══════════════════════════════════════════════════
+   RESPONSIVE
+   ═══════════════════════════════════════════════════ */
+@media (max-width: 1024px) {
+  .display-xl { font-size: 48px; letter-spacing: -1px; }
+  .display-lg { font-size: 36px; letter-spacing: -0.5px; }
+  .display-md { font-size: 28px; letter-spacing: -0.3px; }
+  .hero-inner {
+    -ms-grid-columns: 1fr; grid-template-columns: 1fr;
+  }
+  .hero-inner > :nth-child(1) { -ms-grid-column: 1; }
+  .hero-inner > :nth-child(2) { -ms-grid-column: 1; -ms-grid-row: 2; }
+  .hero-visual { max-height: 400px; }
+  .hero-visual { aspect-ratio: 4/3; }
+  @supports not (aspect-ratio: 1/1) {
+    .hero-visual { height: 0; padding-top: 75%; }
+  }
+  .about-inner {
+    -ms-grid-columns: 1fr; grid-template-columns: 1fr;
+  }
+  .about-inner > :nth-child(1) { -ms-grid-column: 1; }
+  .about-inner > :nth-child(2) { -ms-grid-column: 1; -ms-grid-row: 2; }
+  .about-image { max-height: 400px; }
+  .services-grid {
+    -ms-grid-columns: 1fr var(--spacing-lg) 1fr;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .services-grid > :nth-child(1) { -ms-grid-column: 1; }
+  .services-grid > :nth-child(2) { -ms-grid-column: 3; }
+  .services-grid > :nth-child(3) { -ms-grid-column: 1; -ms-grid-row: 2; }
+  .services-grid > :nth-child(4) { -ms-grid-column: 3; -ms-grid-row: 2; }
+  .services-grid > :nth-child(5) { -ms-grid-column: 1; -ms-grid-row: 3; }
+  .services-grid > :nth-child(6) { -ms-grid-column: 3; -ms-grid-row: 3; }
+  .testimonials-grid {
+    -ms-grid-columns: 1fr var(--spacing-lg) 1fr;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .testimonials-grid > :nth-child(1) { -ms-grid-column: 1; }
+  .testimonials-grid > :nth-child(2) { -ms-grid-column: 3; }
+  .testimonials-grid > :nth-child(3) { -ms-grid-column: 1; -ms-grid-row: 2; }
+  .portfolio-gallery {
+    -ms-grid-columns: 1fr var(--spacing-md) 1fr;
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .portfolio-gallery > :nth-child(1) { -ms-grid-column: 1; }
+  .portfolio-gallery > :nth-child(2) { -ms-grid-column: 3; }
+  .portfolio-gallery > :nth-child(3) { -ms-grid-column: 1; -ms-grid-row: 2; }
+  .portfolio-gallery > :nth-child(4) { -ms-grid-column: 3; -ms-grid-row: 2; }
+  .portfolio-gallery > :nth-child(5) { -ms-grid-column: 1; -ms-grid-row: 3; }
+  .portfolio-gallery > :nth-child(6) { -ms-grid-column: 3; -ms-grid-row: 3; }
+  .footer-top {
+    -ms-grid-columns: 1fr var(--spacing-xxl) 1fr;
+    grid-template-columns: 1fr 1fr;
+  }
+  .footer-top > :nth-child(1) { -ms-grid-column: 1; }
+  .footer-top > :nth-child(2) { -ms-grid-column: 3; }
+  .footer-top > :nth-child(3) { -ms-grid-column: 1; -ms-grid-row: 2; }
+  .footer-top > :nth-child(4) { -ms-grid-column: 3; -ms-grid-row: 2; }
+  .contact-inner {
+    -ms-grid-columns: 1fr; grid-template-columns: 1fr;
+  }
+  .contact-inner > :nth-child(1) { -ms-grid-column: 1; }
+  .contact-inner > :nth-child(2) { -ms-grid-column: 1; -ms-grid-row: 2; }
+}
+
+@media (max-width: 767px) {
+  :root { --spacing-section: 64px; }
+  .display-xl { font-size: 36px; letter-spacing: -0.5px; }
+  .display-lg { font-size: 28px; letter-spacing: -0.3px; }
+  .display-md { font-size: 24px; letter-spacing: 0; }
+  .display-sm { font-size: 22px; letter-spacing: 0; }
+  .nav-links { display: none; }
+  .nav-cta .btn-primary { display: none; }
+  .hamburger { display: -webkit-box; display: -ms-flexbox; display: flex; }
+  .hero-inner { padding-top: 0; min-height: auto; }
+  .hero-content { padding-top: 80px; }
+  .hero-badge { font-size: 12px; }
+  .hero-subtitle { font-size: 16px; }
+  .hero-actions {
+    -webkit-box-orient: vertical; -webkit-box-direction: normal;
+    -ms-flex-direction: column; flex-direction: column;
+  }
+  .hero-actions > * + * { margin-left: 0; margin-top: var(--spacing-sm); }
+  .hero-visual { max-height: 320px; }
+  .hero-visual { aspect-ratio: 4/3; }
+  @supports not (aspect-ratio: 1/1) {
+    .hero-visual { height: 0; padding-top: 75%; }
+  }
+  .about-highlights {
+    -ms-grid-columns: 1fr var(--spacing-md) 1fr;
+    grid-template-columns: 1fr 1fr;
+  }
+  .about-highlights > :nth-child(1) { -ms-grid-column: 1; }
+  .about-highlights > :nth-child(2) { -ms-grid-column: 3; }
+  .about-highlights > :nth-child(3) { -ms-grid-column: 1; -ms-grid-row: 2; }
+  .about-highlights > :nth-child(4) { -ms-grid-column: 3; -ms-grid-row: 2; }
+  .services-grid {
+    -ms-grid-columns: 1fr; grid-template-columns: 1fr;
+  }
+  .services-grid > :nth-child(1) { -ms-grid-column: 1; }
+  .services-grid > :nth-child(2) { -ms-grid-column: 1; -ms-grid-row: 2; }
+  .services-grid > :nth-child(3) { -ms-grid-column: 1; -ms-grid-row: 3; }
+  .services-grid > :nth-child(4) { -ms-grid-column: 1; -ms-grid-row: 4; }
+  .services-grid > :nth-child(5) { -ms-grid-column: 1; -ms-grid-row: 5; }
+  .services-grid > :nth-child(6) { -ms-grid-column: 1; -ms-grid-row: 6; }
+  .portfolio-gallery {
+    -ms-grid-columns: 1fr; grid-template-columns: 1fr;
+    grid-auto-rows: 200px;
+  }
+  .portfolio-gallery > :nth-child(1) { -ms-grid-column: 1; }
+  .portfolio-gallery > :nth-child(2) { -ms-grid-column: 1; -ms-grid-row: 2; }
+  .portfolio-gallery > :nth-child(3) { -ms-grid-column: 1; -ms-grid-row: 3; }
+  .portfolio-gallery > :nth-child(4) { -ms-grid-column: 1; -ms-grid-row: 4; }
+  .portfolio-gallery > :nth-child(5) { -ms-grid-column: 1; -ms-grid-row: 5; }
+  .portfolio-gallery > :nth-child(6) { -ms-grid-column: 1; -ms-grid-row: 6; }
+  .gallery-item:nth-child(1),
+  .gallery-item:nth-child(3),
+  .gallery-item:nth-child(5) { grid-row: auto; }
+  .gallery-item:nth-child(6) { grid-column: auto; }
+  .testimonials-grid {
+    -ms-grid-columns: 1fr; grid-template-columns: 1fr;
+  }
+  .testimonials-grid > :nth-child(1) { -ms-grid-column: 1; }
+  .testimonials-grid > :nth-child(2) { -ms-grid-column: 1; -ms-grid-row: 2; }
+  .testimonials-grid > :nth-child(3) { -ms-grid-column: 1; -ms-grid-row: 3; }
+  .footer-top {
+    -ms-grid-columns: 1fr; grid-template-columns: 1fr;
+    grid-gap: var(--spacing-lg); gap: var(--spacing-lg);
+  }
+  .footer-top > :nth-child(1) { -ms-grid-column: 1; }
+  .footer-top > :nth-child(2) { -ms-grid-column: 1; -ms-grid-row: 2; }
+  .footer-top > :nth-child(3) { -ms-grid-column: 1; -ms-grid-row: 3; }
+  .footer-top > :nth-child(4) { -ms-grid-column: 1; -ms-grid-row: 4; }
+  .footer-bottom {
+    -webkit-box-orient: vertical; -webkit-box-direction: normal;
+    -ms-flex-direction: column; flex-direction: column;
+    text-align: center;
+  }
+  .footer-bottom > * + * { margin-top: var(--spacing-md); }
+  .cta-band { padding: var(--spacing-xxl) var(--spacing-lg); }
+  .contact-inner {
+    -ms-grid-columns: 1fr; grid-template-columns: 1fr;
+  }
+  .contact-inner > :nth-child(1) { -ms-grid-column: 1; }
+  .contact-inner > :nth-child(2) { -ms-grid-column: 1; -ms-grid-row: 2; }
+}
+</style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════
+  1. TOP NAVIGATION
+  ═══════════════════════════════════════════════════ -->
+<nav class="top-nav">
+  <div class="container">
+    <a href="#" class="nav-brand">
+      <span class="nav-brand-mark">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+          <circle cx="10" cy="10" r="9" stroke="#141413" stroke-width="1" opacity="0.2"/>
+          <circle cx="10" cy="3.5" r="2.5" fill="#cc785c"/>
+          <line x1="10" y1="6" x2="10" y2="14" stroke="#141413" stroke-width="0.8"/>
+          <line x1="4" y1="10" x2="16" y2="10" stroke="#141413" stroke-width="0.8"/>
+          <line x1="5.8" y1="5.8" x2="14.2" y2="14.2" stroke="#141413" stroke-width="0.8"/>
+          <line x1="14.2" y1="5.8" x2="5.8" y2="14.2" stroke="#141413" stroke-width="0.8"/>
+        </svg>
+      </span>
+      林若薇
+    </a>
+    <ul class="nav-links">
+      <li><a href="#about" class="nav-link">关于我</a></li>
+      <li><a href="#services" class="nav-link">服务项目</a></li>
+      <li><a href="#portfolio" class="nav-link">作品集</a></li>
+      <li><a href="#testimonials" class="nav-link">客户评价</a></li>
+      <li><a href="#contact" class="nav-link">联系方式</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="#contact" class="btn btn-primary">预约咨询</a>
+      <button class="hamburger" id="hamburger" aria-label="菜单" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#about" class="nav-link">关于我</a>
+  <a href="#services" class="nav-link">服务项目</a>
+  <a href="#portfolio" class="nav-link">作品集</a>
+  <a href="#testimonials" class="nav-link">客户评价</a>
+  <a href="#contact" class="nav-link">联系方式</a>
+</div>
+
+<!-- ═══════════════════════════════════════════════════
+  2. HERO — cream canvas
+  ═══════════════════════════════════════════════════ -->
+<section class="hero-band" id="home">
+  <div class="container hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge animate">
+        <span class="hero-badge-dot"></span>
+        10年专业化妆经验
+      </div>
+      <h1 class="display-xl animate animate-delay-1">
+        为你发现<br>独一无二的美丽
+      </h1>
+      <p class="hero-subtitle animate animate-delay-2">
+        专注于新娘造型、时尚妆容与个人形象设计。以细腻的手法与敏锐的审美，为每一位客户量身打造自信绽放的瞬间。
+      </p>
+      <div class="hero-actions animate animate-delay-3">
+        <a href="#services" class="btn btn-primary">了解服务</a>
+        <a href="#portfolio" class="btn btn-secondary">浏览作品</a>
+      </div>
+    </div>
+    <div class="hero-visual animate animate-delay-2">
+      <div class="hero-visual-placeholder">
+        个人形象照 / 作品展示
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+  3. ABOUT ME
+  ═══════════════════════════════════════════════════ -->
+<section class="section surface-card" id="about">
+  <div class="container">
+    <div class="about-inner">
+      <div class="about-image animate">
+        个人照片 / 工作场景
+      </div>
+      <div class="about-content animate animate-delay-1">
+        <span class="section-label">关于我</span>
+        <h2 class="display-lg">林若薇</h2>
+        <p class="about-text">
+          从业十余年，曾服务于多场大型时装周后台与高端婚礼跟妆。我始终相信化妆不只是遮盖瑕疵，更是发掘每个人与生俱来的独特气质。每一笔触都带着对美的敬畏与对细节的执着。
+        </p>
+        <p class="about-text body-sm text-muted">
+          擅长根据面部骨相与肤色定制妆容方案，风格涵盖清透氧气妆、轻欧美妆、新中式秀禾妆及日系杂志风。坚持使用国际一线品牌产品，确保妆效持久且对肌肤友好。
+        </p>
+        <div class="about-highlights">
+          <div class="highlight-item">
+            <span class="highlight-number">10+</span>
+            <span class="highlight-label caption">从业年限</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-number">2000+</span>
+            <span class="highlight-label caption">服务客户</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-number">50+</span>
+            <span class="highlight-label caption">合作品牌</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-number">300+</span>
+            <span class="highlight-label caption">婚礼跟妆</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+  4. SERVICES
+  ═══════════════════════════════════════════════════ -->
+<section class="section" id="services">
+  <div class="container">
+    <div class="services-header">
+      <span class="section-label">服务项目</span>
+      <h2 class="display-lg">匠心打造每一个妆容</h2>
+      <p class="body-md text-muted">从日常淡妆到终身大事，用心对待每一次执笔</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card animate">
+        <div class="service-icon">💍</div>
+        <h3 class="title-md">新娘造型</h3>
+        <p>包含试妆、婚礼当天全程跟妆、补妆服务。提供婚纱配妆建议，确保从早到晚妆面完美无瑕。</p>
+        <div class="service-footer">
+          <span class="caption">含试妆 + 全程跟妆</span>
+          <span class="service-price">¥3,880</span>
+        </div>
+      </div>
+      <div class="service-card animate animate-delay-1">
+        <div class="service-icon">✨</div>
+        <h3 class="title-md">日常美妆</h3>
+        <p>针对通勤、约会、面试等场景定制的精致妆容。清透自然，强调皮肤质感，打造"第二层肌肤"般的裸妆效果。</p>
+        <div class="service-footer">
+          <span class="caption">单次 / 包含基础护肤</span>
+          <span class="service-price">¥680</span>
+        </div>
+      </div>
+      <div class="service-card animate animate-delay-2">
+        <div class="service-icon">🌙</div>
+        <h3 class="title-md">晚宴派对妆</h3>
+        <p>年会、晚宴、派对等重要场合的精致妆容。比日常妆更浓郁立体，在灯光下展现迷人光彩与轮廓感。</p>
+        <div class="service-footer">
+          <span class="caption">单次 / 可上门服务</span>
+          <span class="service-price">¥1,280</span>
+        </div>
+      </div>
+      <div class="service-card animate">
+        <div class="service-icon">📸</div>
+        <h3 class="title-md">平面拍摄妆</h3>
+        <p>杂志、广告、短视频等平面与视频拍摄的专业化妆服务。根据灯光条件与拍摄主题设计高适配度妆容。</p>
+        <div class="service-footer">
+          <span class="caption">按场次 / 商业拍摄</span>
+          <span class="service-price">¥1,580</span>
+        </div>
+      </div>
+      <div class="service-card animate animate-delay-1">
+        <div class="service-icon">👘</div>
+        <h3 class="title-md">中式秀禾妆</h3>
+        <p>传统中式婚礼造型，包含秀禾服、龙凤褂等搭配妆容。还原古典韵味的同时融入现代审美的精致感。</p>
+        <div class="service-footer">
+          <span class="caption">含中式发型 + 头饰搭配</span>
+          <span class="service-price">¥2,680</span>
+        </div>
+      </div>
+      <div class="service-card animate animate-delay-2">
+        <div class="service-icon">👩‍🏫</div>
+        <h3 class="title-md">个人美妆课</h3>
+        <p>一对一化妆教学，教你根据自身五官特点掌握日常化妆技巧。从底妆到眼妆，手把手带你入门与进阶。</p>
+        <div class="service-footer">
+          <span class="caption">2小时 / 一对一私教</span>
+          <span class="service-price">¥980</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+  5. PORTFOLIO
+  ═══════════════════════════════════════════════════ -->
+<section class="section surface-dark" id="portfolio">
+  <div class="container">
+    <div class="portfolio-header">
+      <span class="section-label">作品集</span>
+      <h2 class="display-lg">每一笔都是用心之作</h2>
+    </div>
+    <div class="portfolio-gallery">
+      <div class="gallery-item animate"><div class="gallery-placeholder">新娘妆作品</div></div>
+      <div class="gallery-item animate animate-delay-1"><div class="gallery-placeholder">日常妆作品</div></div>
+      <div class="gallery-item animate animate-delay-2"><div class="gallery-placeholder">晚宴妆作品</div></div>
+      <div class="gallery-item animate"><div class="gallery-placeholder">秀禾妆作品</div></div>
+      <div class="gallery-item animate animate-delay-1"><div class="gallery-placeholder">拍摄妆作品</div></div>
+      <div class="gallery-item animate animate-delay-2"><div class="gallery-placeholder">创意妆作品</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+  6. TESTIMONIALS
+  ═══════════════════════════════════════════════════ -->
+<section class="section" id="testimonials">
+  <div class="container">
+    <div class="testimonials-header">
+      <span class="section-label">客户评价</span>
+      <h2 class="display-lg">她们的信任与认可</h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="testimonial-card animate">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text body-sm">
+          "若薇老师在我婚礼当天的妆容真的太美了！从试妆就感受到她的专业和细心，当天从早到晚妆容都完美不脱，所有来宾都夸好看。"
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">张</div>
+          <div class="author-info">
+            <span class="author-name">张雨婷</span>
+            <span class="author-role">新娘，2024年5月</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card animate animate-delay-1">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text body-sm">
+          "我平时不化妆，若薇给我画的日常妆非常自然清透，同事都说气色变好了但看不出化了妆。已经约了美妆课，期待学会自己动手！"
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">李</div>
+          <div class="author-info">
+            <span class="author-name">李思雨</span>
+            <span class="author-role">职场女性，日常妆客户</span>
+          </div>
+        </div>
+      </div>
+      <div class="testimonial-card animate animate-delay-2">
+        <div class="testimonial-stars">★★★★★</div>
+        <p class="testimonial-text body-sm">
+          "公司年会找了若薇来化妆，完妆效果惊艳全场！眼妆层次感特别好，整个晚上拍照上镜都非常有立体感，下次重要场合一定还找你。"
+        </p>
+        <div class="testimonial-author">
+          <div class="author-avatar">陈</div>
+          <div class="author-info">
+            <span class="author-name">陈颜</span>
+            <span class="author-role">企业高管，晚宴妆客户</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+  7. CONTACT
+  ═══════════════════════════════════════════════════ -->
+<section class="section surface-card" id="contact">
+  <div class="container">
+    <div class="contact-inner">
+      <div class="contact-info animate">
+        <span class="section-label">联系方式</span>
+        <h2 class="display-lg">期待与你相遇</h2>
+        <p class="body-md text-muted">
+          无论是婚礼跟妆咨询还是日常美妆预约，欢迎随时联系。我会在24小时内回复每一条信息。
+        </p>
+        <div class="contact-item">
+          <div class="contact-item-icon">📍</div>
+          <div>
+            <div class="title-sm">工作室地址</div>
+            <p class="body-sm text-muted">上海市静安区南京西路1688号创意园3楼</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">📞</div>
+          <div>
+            <div class="title-sm">联系电话</div>
+            <p class="body-sm text-muted">+86 138-0000-8888</p>
+          </div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-icon">📧</div>
+          <div>
+            <div class="title-sm">电子邮箱</div>
+            <p class="body-sm text-muted">hello@linruowei.com</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form animate animate-delay-1">
+        <form id="contactForm" novalidate>
+          <div class="form-group">
+            <label class="form-label" for="name">姓名</label>
+            <input type="text" id="name" class="form-input" placeholder="您的姓名" required autocomplete="name">
+            <span class="form-error" id="nameError">请输入姓名</span>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="phone">电话</label>
+            <input type="tel" id="phone" class="form-input" placeholder="您的手机号" required autocomplete="tel">
+            <span class="form-error" id="phoneError">请输入有效的手机号</span>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="service">感兴趣的服务</label>
+            <select id="service" class="form-input">
+              <option value="">请选择</option>
+              <option value="bride">新娘造型</option>
+              <option value="daily">日常美妆</option>
+              <option value="party">晚宴派对妆</option>
+              <option value="photo">平面拍摄妆</option>
+              <option value="chinese">中式秀禾妆</option>
+              <option value="class">个人美妆课</option>
+              <option value="other">其他</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label class="form-label" for="message">留言（可选）</label>
+            <textarea id="message" class="form-textarea" placeholder="欢迎描述您的需求、日期、场合等…"></textarea>
+          </div>
+          <div class="form-submit-row">
+            <button type="submit" class="btn btn-primary" style="width: 100%;">发送预约咨询</button>
+          </div>
+          <div class="form-success" id="formSuccess">
+            感谢您的咨询！我会在24小时内与您联系。
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+  8. CTA BAND — coral
+  ═══════════════════════════════════════════════════ -->
+<section class="section">
+  <div class="container">
+    <div class="cta-band animate">
+      <h2 class="display-sm">准备好发现你的独特之美了吗？</h2>
+      <p class="body-md">预约一次试妆或咨询，让我们共同打造属于你的完美妆容。</p>
+      <a href="#contact" class="btn btn-coral-inverted">立即预约</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════
+  9. FOOTER
+  ═══════════════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">林若薇</div>
+        <p class="footer-desc body-sm">
+          专业化妆造型师，以细腻手感和独特审美为每一位客户打造自信绽放的美丽瞬间。
+        </p>
+      </div>
+      <div>
+        <div class="footer-col-title">服务项目</div>
+        <ul class="footer-links">
+          <li><a href="#services" class="footer-link body-sm">新娘造型</a></li>
+          <li><a href="#services" class="footer-link body-sm">日常美妆</a></li>
+          <li><a href="#services" class="footer-link body-sm">晚宴派对妆</a></li>
+          <li><a href="#services" class="footer-link body-sm">美妆课程</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">快速导航</div>
+        <ul class="footer-links">
+          <li><a href="#about" class="footer-link body-sm">关于我</a></li>
+          <li><a href="#portfolio" class="footer-link body-sm">作品集</a></li>
+          <li><a href="#testimonials" class="footer-link body-sm">客户评价</a></li>
+          <li><a href="#contact" class="footer-link body-sm">联系方式</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">关注我</div>
+        <ul class="footer-links">
+          <li><span class="footer-link body-sm">小红书</span></li>
+          <li><span class="footer-link body-sm">微信</span></li>
+          <li><span class="footer-link body-sm">微博</span></li>
+          <li><span class="footer-link body-sm">抖音</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copyright body-sm">&copy; 2026 林若薇化妆工作室. 保留所有权利.</span>
+      <div class="footer-social">
+        <a href="#" class="social-link" aria-label="小红书">📕</a>
+        <a href="#" class="social-link" aria-label="微信">💬</a>
+        <a href="#" class="social-link" aria-label="微博">📢</a>
+        <a href="#" class="social-link" aria-label="抖音">🎵</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════════════
+  SCRIPTS — cross-browser safe
+  ═══════════════════════════════════════════════════ -->
+<script>
+(function() {
+  // ── Mobile Menu ──────────────────────────────────
+  var hamburger = document.getElementById('hamburger');
+  var mobileMenu = document.getElementById('mobileMenu');
+  var mobileLinks = mobileMenu.querySelectorAll('.nav-link');
+
+  function toggleMenu() {
+    var isActive = mobileMenu.classList.contains('active');
+    if (isActive) {
+      hamburger.classList.remove('active');
+      mobileMenu.classList.remove('active');
+      document.body.style.overflow = '';
+      hamburger.setAttribute('aria-expanded', 'false');
+    } else {
+      hamburger.classList.add('active');
+      mobileMenu.classList.add('active');
+      document.body.style.overflow = 'hidden';
+      hamburger.setAttribute('aria-expanded', 'true');
+    }
+  }
+
+  hamburger.addEventListener('click', toggleMenu);
+  for (var i = 0; i < mobileLinks.length; i++) {
+    mobileLinks[i].addEventListener('click', function() {
+      if (mobileMenu.classList.contains('active')) toggleMenu();
+    });
+  }
+
+  // ── Smooth scroll for anchor links ───────────────
+  var anchors = document.querySelectorAll('a[href^="#"]');
+  for (var a = 0; a < anchors.length; a++) {
+    anchors[a].addEventListener('click', function(e) {
+      var href = this.getAttribute('href');
+      var target = document.querySelector(href);
+      if (target) {
+        e.preventDefault();
+        var navHeight = 64;
+        var targetPosition = target.getBoundingClientRect().top + (window.pageYOffset || document.documentElement.scrollTop) - navHeight;
+        // Use native smooth scroll with polyfill approach
+        try {
+          window.scrollTo({ top: targetPosition, behavior: 'smooth' });
+        } catch (err) {
+          // Fallback for old browsers that don't support scrollTo options
+          document.documentElement.scrollTop = targetPosition;
+          document.body.scrollTop = targetPosition;
+        }
+      }
+    });
+  }
+
+  // ── Scroll animations (with IntersectionObserver fallback) ──
+  var animatedElements = document.querySelectorAll('.animate');
+
+  function showElement(el) {
+    el.classList.add('visible');
+  }
+
+  // Show all elements immediately if no JS → they're visible;
+  // Only hide for JS-enabled browsers
+  if ('IntersectionObserver' in window) {
+    var observer = new IntersectionObserver(function(entries) {
+      for (var i = 0; i < entries.length; i++) {
+        if (entries[i].isIntersecting) {
+          showElement(entries[i].target);
+          observer.unobserve(entries[i].target);
+        }
+      }
+    }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+
+    for (var j = 0; j < animatedElements.length; j++) {
+      observer.observe(animatedElements[j]);
+    }
+  } else {
+    // Fallback: show all elements immediately
+    for (var k = 0; k < animatedElements.length; k++) {
+      showElement(animatedElements[k]);
+    }
+  }
+
+  // ── Contact Form ─────────────────────────────────
+  var form = document.getElementById('contactForm');
+  var successMsg = document.getElementById('formSuccess');
+  var nameError = document.getElementById('nameError');
+  var phoneError = document.getElementById('phoneError');
+
+  form.addEventListener('submit', function(e) {
+    e.preventDefault();
+    var valid = true;
+
+    // Name
+    var nameInput = document.getElementById('name');
+    var name = nameInput.value.replace(/^\s+|\s+$/g, ''); // trim for IE
+    if (!name) {
+      nameError.classList.add('visible');
+      valid = false;
+    } else {
+      nameError.classList.remove('visible');
+    }
+
+    // Phone
+    var phoneInput = document.getElementById('phone');
+    var phone = phoneInput.value.replace(/^\s+|\s+$/g, '');
+    if (!phone || !/^1[3-9]\d{9}$/.test(phone)) {
+      phoneError.classList.add('visible');
+      valid = false;
+    } else {
+      phoneError.classList.remove('visible');
+    }
+
+    if (valid) {
+      form.reset();
+      successMsg.classList.add('visible');
+      setTimeout(function() {
+        successMsg.classList.remove('visible');
+      }, 5000);
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
