@@ -508,11 +508,11 @@ ul { list-style: none; }
   grid-gap: var(--spacing-md);
   gap: var(--spacing-md);
 }
-.portfolio-gallery > :nth-child(1) { -ms-grid-column: 1; }
-.portfolio-gallery > :nth-child(2) { -ms-grid-column: 3; }
-.portfolio-gallery > :nth-child(3) { -ms-grid-column: 5; }
-.portfolio-gallery > :nth-child(4) { -ms-grid-column: 1; -ms-grid-row: 2; }
-.portfolio-gallery > :nth-child(5) { -ms-grid-column: 3; -ms-grid-row: 2; }
+.portfolio-gallery > :nth-child(1) { -ms-grid-column: 1; -ms-grid-column-span: 2; }
+.portfolio-gallery > :nth-child(2) { -ms-grid-column: 5; }
+.portfolio-gallery > :nth-child(3) { -ms-grid-column: 1; -ms-grid-row: 3; }
+.portfolio-gallery > :nth-child(4) { -ms-grid-column: 3; -ms-grid-row: 3; }
+.portfolio-gallery > :nth-child(5) { -ms-grid-column: 5; -ms-grid-row: 3; }
 .gallery-item {
   border-radius: var(--rounded-lg);
   overflow: hidden;
@@ -523,7 +523,7 @@ ul { list-style: none; }
   color: var(--color-on-dark-soft);
   font-size: 13px;
 }
-.gallery-item:nth-child(1) { grid-row: span 2; }
+.gallery-item:nth-child(1) { grid-row: span 2; grid-column: span 2; }
 .gallery-item:nth-child(2) { grid-row: span 2; }
 .gallery-item:nth-child(3) { grid-row: span 2; }
 .gallery-item:nth-child(4) { grid-row: span 2; }
@@ -983,11 +983,11 @@ select.form-input::-ms-expand { display: none; }
     -ms-grid-columns: 1fr var(--spacing-md) 1fr;
     grid-template-columns: repeat(2, 1fr);
   }
-  .portfolio-gallery > :nth-child(1) { -ms-grid-column: 1; }
-  .portfolio-gallery > :nth-child(2) { -ms-grid-column: 3; }
-  .portfolio-gallery > :nth-child(3) { -ms-grid-column: 1; -ms-grid-row: 2; }
-  .portfolio-gallery > :nth-child(4) { -ms-grid-column: 3; -ms-grid-row: 2; }
-  .portfolio-gallery > :nth-child(5) { -ms-grid-column: 1; -ms-grid-row: 3; }
+  .portfolio-gallery > :nth-child(1) { -ms-grid-column: 1; -ms-grid-column-span: 2; }
+  .portfolio-gallery > :nth-child(2) { -ms-grid-column: 1; -ms-grid-row: 3; }
+  .portfolio-gallery > :nth-child(3) { -ms-grid-column: 3; -ms-grid-row: 3; }
+  .portfolio-gallery > :nth-child(4) { -ms-grid-column: 1; -ms-grid-row: 5; }
+  .portfolio-gallery > :nth-child(5) { -ms-grid-column: 3; -ms-grid-row: 5; }
   .footer-top {
     -ms-grid-columns: 1fr var(--spacing-xxl) 1fr;
     grid-template-columns: 1fr 1fr;
